@@ -1,0 +1,10 @@
+# Hide environment files
+.env
+.env.*
+!.env.example
+
+# Hide node_modules folders
+node_modules/
+
+# Hide build folders
+dist/  

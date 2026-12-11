@@ -1,0 +1,94 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  background-color:#090808;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+main .left,
+main .right {
+  height: 100%;
+  flex-basis: 50%;
+  border-radius: 0.7rem;
+}
+
+main .left{
+   background-color: #2f2e2e;
+   position: relative;
+}
+
+.left .code,
+.code pre,
+.code pre code {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  border-radius: 0.7rem;
+  background-color:#1c1a1a;
+  color: #c5c5c4;
+}
+
+.left .code {
+  overflow:auto; 
+}
+
+main .left .review {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color:rgb(187, 187, 247);
+  color:#000000;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 0.7rem;
+}
+
+main .right{
+  background-color:rgb(48, 46, 46) ;
+  padding: 1rem 2rem;
+  color:#f8f8f2;
+  overflow: auto;
+}
+
+.review {
+  cursor: pointer;
+  user-select: none;
+  border: none;
+  transition: transform 0.15s ease, background-color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+}
+
+/* Hover lift */
+.review:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Immediate click press feedback */
+.review:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+/* State while waiting for AI review */
+.review.loading,
+.review:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: scale(0.98);
+}
