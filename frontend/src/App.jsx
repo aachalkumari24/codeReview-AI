@@ -55,7 +55,9 @@ async function reviewCode() {
               fontSize: 16,
               minHeight: "100%",
               width: "100%",
-              color: "#f8f8f2" 
+              color: "#f8f8f2",
+              height: "auto",
+              overflow: "auto"
             }}
             />
           </div>

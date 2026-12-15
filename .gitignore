@@ -1,10 +1,18 @@
-# Hide environment files
+
+# Dependencies
+node_modules/
+
+# Environment variables
 .env
 .env.*
 !.env.example
 
-# Hide node_modules folders
-node_modules/
+# Build files
+dist/
+build/
 
-# Hide build folders
-dist/  
+# Logs
+*.log
+
+# System files
+.DS_Store
